@@ -1,4 +1,4 @@
-## Document Ingestion
+## Ingestion
 
 ```mermaid
 graph LR

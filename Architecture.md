@@ -1,0 +1,1 @@
+A brief overview of the grimoire cli architecture and the user flows.

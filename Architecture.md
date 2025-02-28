@@ -10,6 +10,8 @@ graph LR
 
 For ingesting new data into the vector database for later retrieval the files first get preprocessed and chunked in smaller parts. Then embeddings get created and ingested into the vector database (e.g. PGVector). 
 
+## Retrieval
+
 ```mermaid
 graph LR
     U[User Query] -->|Embedding Model| Q[Query Embedding]
